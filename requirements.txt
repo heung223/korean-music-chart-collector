@@ -1,0 +1,8 @@
+pandas
+requests
+beautifulsoup4
+selenium
+pyarrow
+openpyxl
+tqdm
+jupyter
